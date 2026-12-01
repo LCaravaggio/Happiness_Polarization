@@ -11,8 +11,8 @@ La identificación de los eventos se hizo: </br>
 
 Se evaluó el nivel de conflictividad de los eventos con la base de [GDELT](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/GDELT.ipynb).</br>
 
-Sobre eso se corrieron modelos: </br>
-[Pool](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/ES_Pool.ipynb)</br>
+Sobre eso se corrieron modelos con controles sociodemográficos y de ciudad: </br>
+[Pool](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/ES_Pool.ipynb) </br>
 [Individuales](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/ES_Individual.ipynb)</br>
 
 Se ensayaron algunos ejercicios de robustez: </br>
