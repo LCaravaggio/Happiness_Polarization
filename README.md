@@ -9,11 +9,15 @@ La identificación de los eventos se hizo: </br>
 [Con la base de protestas ACLED](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Protestas_ACLED.ipynb)</br>
 [Con un LLM](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Events_LLM.ipynb)</br>
 
-Se evaluó el nivel de polarización de los eventos con la base de [GDELT](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/GDELT.ipynb).</br>
+Se evaluó el nivel de conflictividad de los eventos con la base de [GDELT](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/GDELT.ipynb).</br>
 
-Sobre eso se corrieron un modelo estático y un modelo dinámico: </br>
-[sin controles](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Event_Studies_Pool.ipynb)</br>
-[con controles](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Event_Studies_Pool_Controles_y_FE.ipynb)</br>
+Sobre eso se corrieron modelos: </br>
+[Pool](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/ES_Pool.ipynb)</br>
+[Individuales](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/ES_Individual.ipynb)</br>
+
+Se ensayaron algunos ejercicios de robustez: </br>
+[Pruebas placebo](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Pruebas%20Placebo.ipynb)</br>
+[Composición de la muestra](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Composici%C3%B3n%20de%20la%20muestra.ipynb)
 
 ## Estado
 Una discusión preliminar se presentó en un Workshop de Investigación en UCA el 8 de Mayo de 2026. [Slides](https://github.com/LCaravaggio/Happiness_Polarization/blob/main/Presentaciones/CARAVAGGIO%20-%20Engagement%20Polarization%20Wellbeing%20-%2008.05.2026.pdf) [Video](https://www.instagram.com/reels/DZIxA6HiMR1/)
