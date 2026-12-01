@@ -1,4 +1,4 @@
-# Bienestar subjetivo y comportamiento político en Latinoamérica
+# Conflicto político, confianza institucional y bienestar subjetivo en América Latina
 
 Actualmente el trabajo solo considera un modelo de Event Studys. 
 
