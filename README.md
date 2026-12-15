@@ -1,4 +1,8 @@
 # Conflicto político, confianza institucional y bienestar subjetivo en América Latina
+## Abstract
+El presente trabajo analiza las variaciones de la confianza institucional, el bienestar subjetivo y otras variables de opinión política en el corto plazo posterior a acontecimientos políticos conflictivos relevantes en América Latina. Para ello, se utilizan microdatos de Latinobarómetro correspondientes a 18 países entre 1995 y 2024 y una estrategia de estudio de eventos que compara las respuestas de individuos entrevistados en distintos momentos del trabajo de campo. Los resultados muestran una disminución de la confianza institucional, pero no permiten identificar variaciones estadísticamente significativas y sistemáticas en la satisfacción con la vida ni en la mayoría de las demás variables consideradas. Las pruebas placebo y los análisis de composición de la muestra aportan evidencia complementaria sobre la robustez de estos resultados. El estudio contribuye así a la literatura sobre bienestar subjetivo y política en América Latina al mostrar que las respuestas de corto plazo ante acontecimientos políticos conflictivos difieren según la dimensión considerada, y que el deterioro de las evaluaciones institucionales no necesariamente se corresponde con cambios inmediatos en el bienestar individual.
+
+## Estructura
 
 Actualmente el trabajo solo considera un modelo de Event Studys. 
 
